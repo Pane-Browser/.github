@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Pane-Browser/pane/blob/main/src/main/logo.svg" width="96" height="96" alt="Pane logo">
+<img src="logo.svg" width="96" height="96" alt="Pane logo">
 
 # Pane
 
@@ -27,12 +27,6 @@ Pane is a desktop web browser built with Electron, React and TypeScript. It's in
 - **Easy switch** — import bookmarks and your search engine from Chrome, Brave, Edge, Chromium, Vivaldi, Firefox or Zen.
 - **Themes** — dark, light or system, any accent color, adjustable roundness.
 
-### Repositories
-
-| Repository | What's in it |
-| --- | --- |
-| [**pane**](https://github.com/pane-browser/pane) | The browser itself |
-
 ### Status
 
-Pane is being built in the open. Sync with Google, packaged installers and more are on the way — follow along in [`pane`](https://github.com/pane-browser/pane).
+Pane is in private development for now. Packaged installers, sync with Google and more are on the way — keep an eye on [pane-browser.app](https://pane-browser.app).
