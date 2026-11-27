@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/pane-browser/pane/src/main/logo.svg" width="96" height="96" alt="Pane logo">
+<img src="https://raw.githubusercontent.com/Pane-Browser/pane/blob/main/src/main/logo.svg" width="96" height="96" alt="Pane logo">
 
 # Pane
 
